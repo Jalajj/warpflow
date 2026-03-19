@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: "Inter", sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-navy text-white antialiased;
+  }
+
+  * {
+    @apply border-brand-border;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass {
+    @apply bg-brand-surface/80 backdrop-blur-lg border border-brand-border;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-brand-cyan to-blue-400 bg-clip-text text-transparent;
+  }
+
+  .hero-gradient {
+    background: radial-gradient(ellipse at top, rgba(0, 180, 216, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at bottom right, rgba(30, 58, 110, 0.3) 0%, transparent 50%),
+                #0A1628;
+  }
+
+  .grid-pattern {
+    background-image:
+      linear-gradient(to right, rgba(30, 58, 110, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(30, 58, 110, 0.1) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 40px rgba(0, 180, 216, 0.3);
+  }
+}
